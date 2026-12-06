@@ -395,6 +395,10 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
   "This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers." Lots of salvageable software :P by [Edward D](https://github.com/Kickball).
 
+- **[OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp)**
+
+  Open-source Model Context Protocol server for comparing live LLM token pricing, context windows, and model specs across providers with zero API keys. Handy for indie builders keeping AI API costs predictable.
+
 ### Courses
 
 Again, I'm not quite fond of listing [$] products made by indie developers targeting indie developers, especially because I haven't tried them myself, but due to several references I assume they are probably worth it and some people might find value in learning about them.
