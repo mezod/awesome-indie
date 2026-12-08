@@ -161,6 +161,10 @@ by **[@mezod](https://twitter.com/mezood)** (Doing things every day with **[ever
 
   What does it take to build a SaaS in 2019? Podcast by [Jon Buda](https://twitter.com/jonbuda) and [Justin Jackson](https://twitter.com/mijustin) as they grow Transistor.fm.
 
+- **[The Flat Rate Dev](https://github.com/scrapertweeter3-prog/poketdev-podcast)**
+
+  Short episodes on the money side of hiring developers by subscription: what a senior engineer actually costs, how a one-request-at-a-time queue works, and scoping Python work from cloud to embedded. Feed and audio in the repo.
+
 ### Talks
 
 - **[David Heinemeier Hansson at Startup School 08](https://www.youtube.com/watch?v=0CDXJ6bMkMY)** by [David Heinemeier Hansson](https://twitter.com/dhh)
