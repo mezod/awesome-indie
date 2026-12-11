@@ -387,6 +387,10 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
   Another list of SaaS, PaaS, and Iaas offerings that have free tiers for developers on a budget. Very useful for exploring ideas and building out proof of concept. By [Guillaume (256kb)](https://github.com/255kb/).
 
+- **[IndiePerks](https://indieperks.dev)**
+
+  Open-source tracker of startup credits and free tiers indie devs can apply for themselves, without VC backing. Each entry shows when it was last verified, what happens when you exceed the limit, and how to apply; official pricing pages are re-checked daily. By [CatKingAC](https://github.com/CatKingAC/indieperks).
+
 - **[Tools Of The Trade](https://github.com/cjbarber/ToolsOfTheTrade)**
 
   Spectacular list of categorized tools for developers resulting from HackerNews threads. By [Chris Barber](https://twitter.com/chrisbarber) and [Craig Davison](https://twitter.com/davisonio).
