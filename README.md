@@ -316,6 +316,10 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
   Awesome list of successful self-funded tech businesses with >$1M revenue
 
+- **[ClientHuntAi](https://sadatriyad.com/projects/clienthuntai)**
+
+  A lead generation SaaS for freelancers and agencies to find client leads from Google Maps, by Sadat Riyad.
+
 ### Events
 
 - **[MicroConf](http://www.microconf.com/)** [$]
