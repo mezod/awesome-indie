@@ -379,6 +379,7 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
 ### Tools
 
+- [StartupPerks](https://startupperks.co) - Free, verified directory of 3,156+ startup credits, cloud/AI grants, and no-VC discounts for bootstrapped founders ([open 2027 dataset](https://github.com/founden-bot/startup-credits-2027-dataset)).
 - **[free-for-dev](https://github.com/ripienaar/free-for-dev)**
 
   A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev. Very useful for bootstrappers to keep initial costs low ;) By [R. I. Pienaar](https://github.com/ripienaar/).
