@@ -378,9 +378,9 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 - **[SideProject Book](http://www.sideprojectbook.com/)** - [$49].
 
 ### Tools
-- [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS menu bar productivity HUD with calendar, timer, and notes.
+- [Cockpit](https://yorben.me/cockpit/) - Free daily dashboard for Mac and Windows: your calendar, Notion tasks, the mail that needs a reply and what's playing in one window, around a 24-hour day dial.
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Native macOS stock ticker living in the unused corner space beside the Dock.
-- [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native markdown editor and reader for macOS.
+- [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free PDF reader for studying: everything around the page freezes over into frosted ice, and your highlights and notes are saved as standard PDF annotations.
 
 - **[free-for-dev](https://github.com/ripienaar/free-for-dev)**
 
