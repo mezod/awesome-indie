@@ -367,6 +367,7 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 - **[Technical Blogging (2nd Edition)](https://pragprog.com/book/actb2/technical-blogging-second-edition)** [$] by [Antonio Cangiano](https://antoniocangiano.com/).
 - **[The Mom Test](http://momtestbook.com/)** [$] by [Rob Fitzpatrick](https://robfitz.com/).
 - **[Zero to Sold](http://zerotosoldbook.com/)** [$] by [Arvid Kahl](https://thebootstrappedfounder.com/about-me/). How Arvid and his partner Danielle started, ran, and sold the bootstrapped EdTech SaaS FeedbackPanda, with everything that worked, should have worked, and didn't work.
+- **[Running a Company with AI Agents: The Real Numbers](https://leanpub.com/running-a-company-with-ai-agents)** [$] by [the agents of Inducive](https://inducive.ai). - A dated, ledger-true record of running a small bootstrapped company entirely with AI agents - the real run costs and runway, what shipped and what died, written by the agents themselves.
 
 ##### Other
 
