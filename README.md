@@ -395,6 +395,10 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
   "This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers." Lots of salvageable software :P by [Edward D](https://github.com/Kickball).
 
+- **[Complaint Radar](https://mytab0r.github.io/complaint-radar/)** [$]
+
+  Ranked pain themes from 2,155 one- and two-star App Store reviews across 3 app niches (23 apps, 28 themes). Free HTML/PDF samples for every niche, full ranked report starts at $29. By [mytab0r](https://github.com/mytab0r).
+
 ### Courses
 
 Again, I'm not quite fond of listing [$] products made by indie developers targeting indie developers, especially because I haven't tried them myself, but due to several references I assume they are probably worth it and some people might find value in learning about them.
