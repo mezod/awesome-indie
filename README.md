@@ -379,6 +379,10 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
 ### Tools
 
+
+- **[PostEverywhere](https://posteverywhere.ai)**
+
+  AI-powered social media scheduling and cross-posting platform for indie makers and solo founders to publish across LinkedIn, X, TikTok, Instagram, YouTube, and Threads from one dashboard.
 - **[free-for-dev](https://github.com/ripienaar/free-for-dev)**
 
   A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev. Very useful for bootstrappers to keep initial costs low ;) By [R. I. Pienaar](https://github.com/ripienaar/).
