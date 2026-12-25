@@ -394,6 +394,7 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 - **[awesome-selfhosted](https://github.com/Kickball/awesome-selfhosted)**
 
   "This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers." Lots of salvageable software :P by [Edward D](https://github.com/Kickball).
+* [NeoUGC Free Video & Ad Tools](https://neougc.com/tools) - 9 browser-local, zero-login utilities for product demo and ad videos (safe-zone previewer, local C2PA & AI policy checker, SRT converter, duration/FPS calculator).
 
 ### Courses
 
