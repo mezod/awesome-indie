@@ -35,6 +35,7 @@ by **[@mezod](https://twitter.com/mezood)** (Doing things every day with **[ever
 - [Tools](#tools)
 - [Courses](#courses)
 - [Specific Topics](#specific-topics)
+- [SynDesk](https://syndesk.app/en/) - Cross-platform software KVM for sharing one keyboard, mouse, clipboard, microphone, and system audio across Windows, macOS, and Linux over encrypted LAN.
 
 ### Communities
 - **[IndieHackers](https://www.indiehackers.com/businesses)**
