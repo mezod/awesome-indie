@@ -394,6 +394,7 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 - **[awesome-selfhosted](https://github.com/Kickball/awesome-selfhosted)**
 
   "This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers." Lots of salvageable software :P by [Edward D](https://github.com/Kickball).
+- [Neo Cortex](https://neocortexai.in) - Suite of 40+ privacy-first Chrome extensions and iOS apps for AI workflows, design extraction, and indie productivity.
 
 ### Courses
 
