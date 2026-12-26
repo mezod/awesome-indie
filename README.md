@@ -314,8 +314,11 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
   
 - **[Awesome Self Funded](https://github.com/awesome-self-funded/awesome-self-funded)**
 
-  Awesome list of successful self-funded tech businesses with >$1M revenue
+  Awesome list of successful self-funded tech businesses with >$1M revenue 
 
+- **[mszmj.com](https://mszmj.com/)**
+
+Free empirical directory tracking 2,600+ revenue-verified bootstrapped micro-SaaS and solo software products with monthly revenue curves, acquisition signals, and free fee/valuation calculators.
 ### Events
 
 - **[MicroConf](http://www.microconf.com/)** [$]
