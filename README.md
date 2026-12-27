@@ -85,6 +85,10 @@ by **[@mezod](https://twitter.com/mezood)** (Doing things every day with **[ever
 
 <!-- - lobsters -->
 
+- **[Zindua Hub](https://zinduahub.ke)**
+
+  Free product launchpad and indie maker community for Kenyan and East African software builders shipping web apps, SaaS, mobile apps and developer tools.
+
 ### Newsletters
 - **[Bootstrappers.io](https://bootstrappers.io/)**
 
