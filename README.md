@@ -395,6 +395,10 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
   "This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers." Lots of salvageable software :P by [Edward D](https://github.com/Kickball).
 
+- **[RateCraft 2027](https://ratecraft-2027.cloud.run)**
+
+  Free, no-signup freelance rate, quarterly tax reserve, and 3-tier project proposal calculator (plus an MIT-licensed zero-dependency CLI on [GitHub](https://github.com/seti312/ratecraft-freelance-pricing-2027)) to help independent developers price projects sustainably after non-billable hours and taxes.
+
 ### Courses
 
 Again, I'm not quite fond of listing [$] products made by indie developers targeting indie developers, especially because I haven't tried them myself, but due to several references I assume they are probably worth it and some people might find value in learning about them.
