@@ -391,14 +391,13 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
   Spectacular list of categorized tools for developers resulting from HackerNews threads. By [Chris Barber](https://twitter.com/chrisbarber) and [Craig Davison](https://twitter.com/davisonio).
 
+- **[SmartBizCalc](https://smartbizcalc.com)**
+
+  Free collection of 800+ business and financial calculators for indie developers, freelancers, and small business owners. Covers self-employment tax, quarterly estimated tax, 1099-vs-W2, break-even analysis, profit margins, startup costs, contractor pricing, and more. No sign-up required.
+
 - **[awesome-selfhosted](https://github.com/Kickball/awesome-selfhosted)**
 
   "This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers." Lots of salvageable software :P by [Edward D](https://github.com/Kickball).
-
-
-- **[SmartBizCalc](https://smartbizcalc.com)**
-
-  292 free calculators covering tax, pricing, insurance, and break-even for small businesses and independent contractors. Useful for quickly modeling business finances without a spreadsheet.
 
 ### Courses
 
@@ -435,8 +434,6 @@ In the future, I'd like to have a list of resources for more specific topics or 
  - 'how do i deal with support'
  - 'types of digital products'
  - 'legal aspects'
- - 'financial tools for indie businesses'
-   - **[SmartBizCalc](https://smartbizcalc.com)** - 380+ free calculators for small business owners: break-even, EBITDA, S-corp tax savings, startup cost, self-employment tax, contractor pricing. No signup required.
  <!-- https://termsfeed.com -->
  - 'typical mistakes'
  <!-- https://www.47hats.com/2017/05/10/startup-mistake-1-anonymous-startup/ -->
