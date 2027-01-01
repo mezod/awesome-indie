@@ -393,6 +393,11 @@ There's obviously a million posts on the topic. I'm sure this is not a good sele
 
 - **[awesome-selfhosted](https://github.com/Kickball/awesome-selfhosted)**
 
+- **[Feedvote](https://feedvote.app)**
+
+  Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier + 50% off for startups).
+
+
   "This is a list of Free Software network services and web applications which can be hosted locally. Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers." Lots of salvageable software :P by [Edward D](https://github.com/Kickball).
 
 ### Courses
